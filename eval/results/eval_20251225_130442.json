@@ -1,0 +1,282 @@
+{
+  "timestamp": "2025-12-25T13:04:42.595911",
+  "total": 30,
+  "correct": 0,
+  "wrong": 30,
+  "hallucinations": 0,
+  "no_answer": 0,
+  "accuracy": 0.0,
+  "avg_score": 0.0,
+  "results": [
+    {
+      "question": "What is a stop-loss order?",
+      "expected": "A stop-loss order automatically sells a stock when it reaches a specified price to limit losses",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is SIP?",
+      "expected": "Systematic Investment Plan - a method of investing fixed amounts regularly in mutual funds",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What does P/E ratio mean?",
+      "expected": "Price to Earnings ratio - stock price divided by earnings per share, measures valuation",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is diversification?",
+      "expected": "Spreading investments across different assets to reduce risk",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is an IPO?",
+      "expected": "Initial Public Offering - when a company first sells shares to the public",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is dividend?",
+      "expected": "Portion of company profits distributed to shareholders",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is market capitalization?",
+      "expected": "Total value of all company shares - calculated by multiplying share price by total shares",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is a mutual fund?",
+      "expected": "Investment vehicle pooling money from multiple investors to buy diversified securities",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is intrinsic value?",
+      "expected": "The true underlying value of a company based on fundamentals, not market price",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is margin of safety?",
+      "expected": "Difference between intrinsic value and market price - buying below true value for protection",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is a bull market?",
+      "expected": "Market condition with rising prices and investor optimism",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is a bear market?",
+      "expected": "Market condition with falling prices, typically 20% decline from recent highs",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is asset allocation?",
+      "expected": "Strategy of dividing investments among different asset categories like stocks, bonds, cash",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is compound interest?",
+      "expected": "Interest calculated on initial principal plus accumulated interest from previous periods",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is a blue-chip stock?",
+      "expected": "Shares of large, established companies with reliable performance and dividends",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is volatility?",
+      "expected": "Measure of price fluctuation - higher volatility means greater price swings",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is a portfolio?",
+      "expected": "Collection of financial investments like stocks, bonds, mutual funds owned by investor",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is liquidity?",
+      "expected": "How quickly an asset can be converted to cash without significant price impact",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is ROI?",
+      "expected": "Return on Investment - percentage gain or loss relative to investment cost",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is a stock exchange?",
+      "expected": "Marketplace where stocks and securities are bought and sold, like NYSE or NASDAQ",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is value investing?",
+      "expected": "Investment strategy of buying undervalued stocks trading below intrinsic worth",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is an economic moat?",
+      "expected": "Competitive advantage protecting company from rivals, ensuring long-term profits",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is rebalancing?",
+      "expected": "Adjusting portfolio back to target asset allocation by buying/selling securities",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is a brokerage account?",
+      "expected": "Account with licensed firm that executes buy and sell orders for investments",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is inflation?",
+      "expected": "General increase in prices over time, reducing purchasing power of money",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is a bond?",
+      "expected": "Debt security where investor loans money to entity for fixed interest payments",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is dollar-cost averaging?",
+      "expected": "Investing fixed amounts at regular intervals regardless of price to reduce timing risk",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is market order?",
+      "expected": "Order to buy or sell immediately at current market price",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is limit order?",
+      "expected": "Order to buy or sell only at specified price or better",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    },
+    {
+      "question": "What is beta in stocks?",
+      "expected": "Measure of stock volatility relative to overall market - beta above 1 means more volatile",
+      "answer": "",
+      "contexts_count": 0,
+      "score": 0.0,
+      "status": "ERROR",
+      "error": "500 Server Error: Internal Server Error for url: http://127.0.0.1:8001/query/"
+    }
+  ]
+}

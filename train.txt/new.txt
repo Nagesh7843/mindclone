@@ -1,0 +1,43 @@
+$batch = @{
+  items = @(
+
+    @{ text = "Q: What is phishing? A: Trick to steal sensitive information via fake communication."; source = "cybersecurity" },
+    @{ text = "Q: What is SQL injection? A: Injecting malicious SQL through user input."; source = "cybersecurity" },
+    @{ text = "Q: What is encryption? A: Converting data into unreadable form using keys."; source = "cybersecurity" },
+    @{ text = "Q: What is a firewall? A: System that filters network traffic."; source = "cybersecurity" },
+    @{ text = "Q: What is zero-day vulnerability? A: Unknown unpatched security flaw."; source = "cybersecurity" },
+
+    @{ text = "Q: How do you ask politely for help? A: Could you please help me with this?"; source = "english-conversation" },
+    @{ text = "Q: Formal alternative for I think? A: In my opinion."; source = "english-conversation" },
+    @{ text = "Q: How to disagree politely? A: I understand your point, but I disagree."; source = "english-conversation" },
+    @{ text = "Q: Meaning of break the ice? A: Start a conversation."; source = "english-conversation" },
+    @{ text = "Q: Correct sentence: He don't or He doesn't? A: He doesn't."; source = "english-conversation" },
+
+    @{ text = "Q: Capital of India? A: New Delhi."; source = "general-knowledge" },
+    @{ text = "Q: Largest planet in solar system? A: Jupiter."; source = "general-knowledge" },
+    @{ text = "Q: Father of computer science? A: Alan Turing."; source = "general-knowledge" },
+    @{ text = "Q: Speed of light? A: Approximately 3e8 meters per second."; source = "general-knowledge" },
+    @{ text = "Q: Currency of Japan? A: Yen."; source = "general-knowledge" },
+
+    @{ text = "Q: How can I study effectively? A: Use focused sessions and active recall."; source = "student-chatbot" },
+    @{ text = "Q: How to avoid procrastination? A: Break tasks into small steps."; source = "student-chatbot" },
+    @{ text = "Q: Best revision strategy? A: Spaced repetition."; source = "student-chatbot" },
+    @{ text = "Q: How many hours should a student study? A: 5 to 7 focused hours daily."; source = "student-chatbot" },
+    @{ text = "Q: How to improve concentration? A: Remove distractions and time-block work."; source = "student-chatbot" },
+
+    @{ text = "Q: What is a stock? A: Ownership share in a company."; source = "finance" },
+    @{ text = "Q: What is market capitalization? A: Share price multiplied by total shares."; source = "finance" },
+    @{ text = "Q: What is compounding? A: Earning returns on previous returns."; source = "finance" },
+    @{ text = "Q: What is stop-loss? A: Predefined exit to limit losses."; source = "finance" },
+    @{ text = "Q: Why most traders lose money? A: Poor risk management."; source = "finance" }
+
+  )
+}
+
+$json = $batch | ConvertTo-Json -Depth 5 -Compress
+
+Invoke-RestMethod `
+  -Method Post `
+  -Uri "http://127.0.0.1:8001/ingest/batch" `
+  -ContentType "application/json" `
+  -Body $json

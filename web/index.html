@@ -1,0 +1,380 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>MindClone Chat</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #050b17;
+      --panel: #0c1426;
+      --panel-2: #0f1b33;
+      --accent: #0ea5e9;
+      --accent-2: #f59e0b;
+      --text: #e5edff;
+      --muted: #9fb3ce;
+      --border: #1e2a44;
+      --success: #16a34a;
+      --danger: #f87171;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: 'Space Grotesk', sans-serif;
+      background: radial-gradient(circle at 20% 20%, rgba(14,165,233,0.12), transparent 30%),
+                  radial-gradient(circle at 80% 10%, rgba(245,158,11,0.12), transparent 28%),
+                  linear-gradient(135deg, #050b17 0%, #060d1c 40%, #050b17 100%);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.6rem; letter-spacing: -0.02em; }
+    p { margin: 0; color: var(--muted); }
+    a { color: var(--accent); }
+    .app {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 18px;
+    }
+    .panel {
+      background: linear-gradient(145deg, var(--panel) 0%, var(--panel-2) 100%);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(14,165,233,0.12);
+      color: var(--accent);
+      font-size: 0.9rem;
+      border: 1px solid rgba(14,165,233,0.3);
+    }
+    label { display: block; color: var(--muted); font-size: 0.95rem; margin-top: 10px; }
+    input, textarea, select {
+      width: 100%;
+      background: #0b1224;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-family: inherit;
+      margin-top: 6px;
+      transition: border 0.2s, box-shadow 0.2s;
+    }
+    input:focus, textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 2px rgba(14,165,233,0.15); }
+    textarea { resize: vertical; min-height: 70px; }
+    button {
+      width: 100%;
+      border: none;
+      border-radius: 12px;
+      padding: 12px;
+      background: linear-gradient(135deg, var(--accent) 0%, #14b8a6 100%);
+      color: #031426;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      box-shadow: 0 10px 30px rgba(14,165,233,0.28);
+    }
+    button:hover { transform: translateY(-1px); box-shadow: 0 16px 40px rgba(14,165,233,0.35); }
+    button:disabled { opacity: 0.6; cursor: not-allowed; transform: none; box-shadow: none; }
+    .ghost { background: transparent; color: var(--muted); border: 1px solid var(--border); box-shadow: none; }
+    .ghost:hover { border-color: var(--accent); color: var(--text); }
+    .stack { display: grid; gap: 10px; }
+    .split { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+    .small { font-size: 0.9rem; color: var(--muted); }
+    .chat-shell {
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      height: 86vh;
+      min-height: 560px;
+      gap: 12px;
+    }
+    .chat-window {
+      background: #070d1a;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+      overflow-y: auto;
+      scroll-behavior: smooth;
+    }
+    .msg {
+      margin-bottom: 12px;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,0.04);
+      background: rgba(255,255,255,0.02);
+    }
+    .msg.user { border-color: rgba(14,165,233,0.4); background: rgba(14,165,233,0.08); }
+    .msg.bot { border-color: rgba(245,158,11,0.35); background: rgba(245,158,11,0.06); }
+    .msg h4 { margin: 0 0 6px; font-size: 0.95rem; color: var(--muted); letter-spacing: 0.01em; }
+    .msg .body { white-space: pre-wrap; line-height: 1.6; }
+    .meta { display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: var(--muted); margin-top: 6px; }
+    .badge { padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); font-size: 0.8rem; }
+    .success { color: var(--success); border-color: rgba(22,163,74,0.4); }
+    .danger { color: var(--danger); border-color: rgba(248,113,113,0.4); }
+    .contexts {
+      margin-top: 10px;
+      border-left: 3px solid var(--border);
+      padding-left: 10px;
+      display: grid;
+      gap: 8px;
+    }
+    .context-item {
+      background: #0b1224;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 0.92rem;
+      line-height: 1.5;
+    }
+    .input-row { display: grid; grid-template-columns: 1fr 110px; gap: 10px; }
+    .top-actions { display: grid; grid-template-columns: repeat(auto-fit,minmax(120px,1fr)); gap: 8px; margin-top: 10px; }
+    .muted-btn { background: #0b1224; color: var(--text); border: 1px solid var(--border); box-shadow: none; }
+    .muted-btn:hover { border-color: var(--accent); color: var(--text); }
+    .status-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+    .hint { color: var(--muted); font-size: 0.85rem; margin-top: 6px; }
+    .mini-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(140px,1fr)); gap: 8px; margin-top: 10px; }
+    .kbd { background: #0b1224; border: 1px solid var(--border); padding: 2px 6px; border-radius: 6px; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside class="panel">
+      <div class="header">
+        <div>
+          <h1>MindClone</h1>
+          <p>Chat with your RAG stack, per-user data aware.</p>
+        </div>
+        <span class="pill">Live</span>
+      </div>
+
+      <div class="stack">
+        <label>Base URL
+          <input id="baseUrl" value="http://127.0.0.1:8001" />
+        </label>
+        <div class="split">
+          <div>
+            <label>User ID
+              <input id="userId" placeholder="e.g., alice" />
+            </label>
+          </div>
+          <div>
+            <label>Correlation ID
+              <input id="cid" placeholder="optional" />
+            </label>
+          </div>
+        </div>
+        <label class="small" style="display:flex; align-items:center; gap:8px;">
+          <input type="checkbox" id="useCache" checked style="width:auto" />
+          <span>Use cache for repeated queries</span>
+        </label>
+      </div>
+
+      <div class="top-actions">
+        <button class="muted-btn" onclick="health()">Health</button>
+        <button class="muted-btn" onclick="metrics()">Metrics</button>
+        <button class="muted-btn" onclick="cacheStats()">Cache Stats</button>
+      </div>
+
+      <div class="mini-grid">
+        <button class="ghost" onclick="quickFill('What is this system?')">What is this?</button>
+        <button class="ghost" onclick="quickFill('Summarize recent changes')">Summaries</button>
+        <button class="ghost" onclick="quickFill('List capabilities')">Capabilities</button>
+      </div>
+
+      <div class="status-row" id="statusRow"></div>
+
+      <div class="hint">Tip: User IDs drive separate storage and exports. Keep them stable per user.</div>
+      <pre id="out" style="margin-top:12px; max-height:220px; overflow:auto"></pre>
+    </aside>
+
+    <main class="panel chat-shell">
+      <div>
+        <div class="header" style="margin-bottom:6px">
+          <div>
+            <h1 style="font-size:1.4rem">Conversation</h1>
+            <p>Ask anything; context will be shown with the answer.</p>
+          </div>
+          <div class="pill" id="cachePill">Cache: on</div>
+        </div>
+      </div>
+
+      <div class="chat-window" id="chatWindow"></div>
+
+      <div class="stack">
+        <label>Prompt
+          <textarea id="question" rows="3" placeholder="Ask a question..."></textarea>
+        </label>
+        <div class="input-row">
+          <button id="askBtn" onclick="query()">Send</button>
+          <button class="ghost" onclick="resetChat()">Clear</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const state = { messages: [] };
+
+    function headers() {
+      const cid = document.getElementById('cid').value.trim();
+      const h = { 'Content-Type': 'application/json' };
+      if (cid) h['X-Correlation-ID'] = cid;
+      return h;
+    }
+
+    function base() {
+      return document.getElementById('baseUrl').value.replace(/\/$/, '');
+    }
+
+    function print(obj) {
+      document.getElementById('out').textContent = typeof obj === 'string' ? obj : JSON.stringify(obj, null, 2);
+    }
+
+    function addStatus(text, tone = 'info') {
+      const row = document.getElementById('statusRow');
+      const span = document.createElement('span');
+      span.className = `badge ${tone === 'success' ? 'success' : tone === 'danger' ? 'danger' : ''}`;
+      span.textContent = text;
+      row.innerHTML = '';
+      row.appendChild(span);
+      setTimeout(() => row.removeChild(span), 3200);
+    }
+
+    function renderChat() {
+      const win = document.getElementById('chatWindow');
+      win.innerHTML = state.messages.map((m) => {
+        const contexts = m.contexts?.length ? `
+          <div class="contexts">
+            ${m.contexts.map((c, i) => `<div class="context-item"><strong>Context ${i + 1}:</strong> ${c}</div>`).join('')}
+          </div>` : '';
+        const meta = m.meta ? `<div class="meta">${m.meta}</div>` : '';
+        return `
+          <div class="msg ${m.role}">
+            <h4>${m.role === 'user' ? 'You' : 'MindClone'}</h4>
+            <div class="body">${m.text}</div>
+            ${meta}
+            ${contexts}
+          </div>
+        `;
+      }).join('');
+      win.scrollTop = win.scrollHeight;
+    }
+
+    function quickFill(text) {
+      document.getElementById('question').value = text;
+    }
+
+    function resetChat() {
+      state.messages = [];
+      renderChat();
+      addStatus('Chat cleared');
+    }
+
+    async function health() {
+      const r = await fetch(base() + '/health', { headers: headers() });
+      const data = await r.json();
+      print(data);
+      addStatus('Health ok', 'success');
+    }
+
+    async function metrics() {
+      const r = await fetch(base() + '/metrics', { headers: headers() });
+      print(await r.json());
+      addStatus('Metrics loaded');
+    }
+
+    async function cacheStats() {
+      const r = await fetch(base() + '/query/cache/stats', { headers: headers() });
+      print(await r.json());
+      addStatus('Cache stats loaded');
+    }
+
+    function setLoading(loading) {
+      const btn = document.getElementById('askBtn');
+      btn.disabled = loading;
+      btn.textContent = loading ? 'Thinking...' : 'Send';
+    }
+
+    async function query() {
+      const question = document.getElementById('question').value.trim();
+      const use_cache = document.getElementById('useCache').checked;
+      const user_id = document.getElementById('userId').value.trim() || 'default';
+      if (!question) return addStatus('Enter a question', 'danger');
+
+      document.getElementById('cachePill').textContent = `Cache: ${use_cache ? 'on' : 'off'}`;
+      state.messages.push({ role: 'user', text: question });
+      renderChat();
+
+      setLoading(true);
+      try {
+        const r = await fetch(base() + '/query/', {
+          method: 'POST',
+          headers: headers(),
+          body: JSON.stringify({ question, use_cache, user_id })
+        });
+        const data = await r.json();
+
+        const metaParts = [];
+        if (data.cached) metaParts.push('cached');
+        if (data.metadata?.source) metaParts.push(`source: ${data.metadata.source}`);
+        if (data.metadata?.user_id) metaParts.push(`user: ${data.metadata.user_id}`);
+        const meta = metaParts.length ? metaParts.join(' | ') : '';
+
+        state.messages.push({
+          role: 'bot',
+          text: data.answer || 'No answer returned.',
+          contexts: data.retrieved_context || [],
+          meta
+        });
+        renderChat();
+        addStatus(data.cached ? 'Served from cache' : 'Fresh answer', 'success');
+      } catch (err) {
+        state.messages.push({ role: 'bot', text: 'Error: ' + err.message, meta: 'request failed' });
+        renderChat();
+        addStatus('Request failed', 'danger');
+      } finally {
+        setLoading(false);
+      }
+    }
+
+    document.getElementById('useCache').addEventListener('change', (e) => {
+      document.getElementById('cachePill').textContent = `Cache: ${e.target.checked ? 'on' : 'off'}`;
+    });
+
+    // Keyboard shortcut: Ctrl+Enter to send
+    document.getElementById('question').addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+        query();
+      }
+    });
+
+    // Restore cached baseUrl/userId if present
+    (function init() {
+      const storedBase = localStorage.getItem('mc_base');
+      const storedUser = localStorage.getItem('mc_user');
+      if (storedBase) document.getElementById('baseUrl').value = storedBase;
+      if (storedUser) document.getElementById('userId').value = storedUser;
+      document.getElementById('baseUrl').addEventListener('change', () => localStorage.setItem('mc_base', base()));
+      document.getElementById('userId').addEventListener('change', () => localStorage.setItem('mc_user', document.getElementById('userId').value.trim()));
+      renderChat();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,626 @@
+[
+  {
+    "question": "What is a stop-loss order?",
+    "answer": "A stop-loss order is an instruction to automatically sell a stock when it reaches a specified price, limiting potential losses. It protects investors from large downturns by executing a sale before losses become too severe.",
+    "source": "finance-trading",
+    "category": "trading"
+  },
+  {
+    "question": "What is SIP in investing?",
+    "answer": "SIP (Systematic Investment Plan) is a method of investing fixed amounts regularly in mutual funds, typically monthly. It enables rupee cost averaging and disciplined investing without timing the market.",
+    "source": "finance-instruments",
+    "category": "investment_methods"
+  },
+  {
+    "question": "What does P/E ratio measure?",
+    "answer": "P/E ratio (Price to Earnings) measures a stock's valuation by dividing share price by earnings per share. A high P/E suggests investors expect growth; low P/E may indicate undervaluation or concerns.",
+    "source": "finance-metrics",
+    "category": "valuation"
+  },
+  {
+    "question": "What is diversification in investing?",
+    "answer": "Diversification is spreading investments across different assets, sectors, and geographies to reduce risk. It prevents a single investment failure from devastating your portfolio.",
+    "source": "finance-strategy",
+    "category": "risk_management"
+  },
+  {
+    "question": "What is an IPO?",
+    "answer": "IPO (Initial Public Offering) is when a private company first sells shares to the public on a stock exchange. It raises capital for the company and allows early investors to exit.",
+    "source": "finance-markets",
+    "category": "corporate_actions"
+  },
+  {
+    "question": "What is a dividend?",
+    "answer": "A dividend is a portion of company profits distributed to shareholders, usually quarterly. It provides income to investors and signals company financial health.",
+    "source": "finance-returns",
+    "category": "income"
+  },
+  {
+    "question": "What is market capitalization?",
+    "answer": "Market capitalization is the total value of all company shares, calculated by multiplying share price by total outstanding shares. It categorizes companies as large-cap, mid-cap, or small-cap.",
+    "source": "finance-metrics",
+    "category": "company_size"
+  },
+  {
+    "question": "What is a mutual fund?",
+    "answer": "A mutual fund is an investment vehicle pooling money from multiple investors to buy diversified securities. Professional fund managers handle stock selection and portfolio management.",
+    "source": "finance-instruments",
+    "category": "collective_investment"
+  },
+  {
+    "question": "What is intrinsic value?",
+    "answer": "Intrinsic value is the true underlying worth of a company based on fundamentals like earnings, assets, and growth potential. Value investors buy stocks trading below intrinsic value.",
+    "source": "finance-valuation",
+    "category": "value_investing"
+  },
+  {
+    "question": "What is margin of safety in investing?",
+    "answer": "Margin of safety is the difference between a stock's intrinsic value and its market price. Buying with a large margin of safety protects against valuation errors and market volatility.",
+    "source": "finance-buffett",
+    "category": "value_investing"
+  },
+  {
+    "question": "What is a bull market?",
+    "answer": "A bull market is a market condition characterized by rising prices, strong economic indicators, and investor optimism. Typically defined as a 20% rise from recent lows.",
+    "source": "finance-markets",
+    "category": "market_conditions"
+  },
+  {
+    "question": "What is a bear market?",
+    "answer": "A bear market is a market condition with falling prices and pessimism, typically defined as a 20% decline from recent highs. It often accompanies economic downturns.",
+    "source": "finance-markets",
+    "category": "market_conditions"
+  },
+  {
+    "question": "What is asset allocation?",
+    "answer": "Asset allocation is the strategy of dividing investments among different asset classes like stocks, bonds, and cash. It balances risk and return based on goals and time horizon.",
+    "source": "finance-strategy",
+    "category": "portfolio_management"
+  },
+  {
+    "question": "What is compound interest?",
+    "answer": "Compound interest is interest calculated on both the initial principal and accumulated interest from previous periods. It accelerates wealth growth over time through exponential returns.",
+    "source": "finance-fundamentals",
+    "category": "returns"
+  },
+  {
+    "question": "What is a blue-chip stock?",
+    "answer": "A blue-chip stock represents a large, established company with reliable performance, strong financials, and consistent dividends. Examples include companies in major indices like Dow Jones.",
+    "source": "finance-stocks",
+    "category": "stock_types"
+  },
+  {
+    "question": "What is volatility in markets?",
+    "answer": "Volatility measures the degree of price fluctuation in a security or market. Higher volatility means greater price swings and risk, while lower volatility indicates stability.",
+    "source": "finance-risk",
+    "category": "risk_metrics"
+  },
+  {
+    "question": "What is a portfolio?",
+    "answer": "A portfolio is a collection of financial investments including stocks, bonds, mutual funds, and other assets owned by an investor. It's diversified to balance risk and returns.",
+    "source": "finance-basics",
+    "category": "investment_structure"
+  },
+  {
+    "question": "What is liquidity?",
+    "answer": "Liquidity measures how quickly an asset can be converted to cash without significantly affecting its price. Stocks are highly liquid; real estate is less liquid.",
+    "source": "finance-fundamentals",
+    "category": "asset_properties"
+  },
+  {
+    "question": "What does ROI mean?",
+    "answer": "ROI (Return on Investment) is the percentage gain or loss relative to the investment cost. Calculated as (Current Value - Cost) / Cost × 100.",
+    "source": "finance-metrics",
+    "category": "performance"
+  },
+  {
+    "question": "What is a stock exchange?",
+    "answer": "A stock exchange is a marketplace where stocks and securities are bought and sold. Major exchanges include NYSE, NASDAQ, BSE, and NSE.",
+    "source": "finance-markets",
+    "category": "infrastructure"
+  },
+  {
+    "question": "What is value investing?",
+    "answer": "Value investing is a strategy of buying undervalued stocks trading below their intrinsic worth. Popularized by Benjamin Graham and Warren Buffett, it requires patience and fundamental analysis.",
+    "source": "finance-buffett",
+    "category": "investment_philosophy"
+  },
+  {
+    "question": "What is an economic moat?",
+    "answer": "An economic moat is a competitive advantage protecting a company from rivals, ensuring long-term profitability. Examples include brand power, network effects, patents, and cost advantages.",
+    "source": "finance-buffett",
+    "category": "competitive_advantage"
+  },
+  {
+    "question": "What is portfolio rebalancing?",
+    "answer": "Rebalancing is adjusting your portfolio back to target asset allocation by buying underweighted and selling overweighted securities. It maintains desired risk levels and enforces discipline.",
+    "source": "finance-strategy",
+    "category": "portfolio_management"
+  },
+  {
+    "question": "What is a brokerage account?",
+    "answer": "A brokerage account is an account with a licensed firm that executes buy and sell orders for stocks, bonds, and other securities. It can be full-service or discount.",
+    "source": "finance-infrastructure",
+    "category": "accounts"
+  },
+  {
+    "question": "What is inflation?",
+    "answer": "Inflation is the general increase in prices over time, reducing the purchasing power of money. Measured by CPI (Consumer Price Index), it erodes savings and fixed income returns.",
+    "source": "finance-economics",
+    "category": "economic_indicators"
+  },
+  {
+    "question": "What is a bond?",
+    "answer": "A bond is a debt security where an investor loans money to a borrower (government or corporation) for fixed interest payments and principal repayment at maturity.",
+    "source": "finance-instruments",
+    "category": "fixed_income"
+  },
+  {
+    "question": "What is dollar-cost averaging?",
+    "answer": "Dollar-cost averaging is investing fixed amounts at regular intervals regardless of price. It reduces timing risk by buying more shares when prices are low and fewer when high.",
+    "source": "finance-strategy",
+    "category": "investment_methods"
+  },
+  {
+    "question": "What is a market order?",
+    "answer": "A market order instructs immediate buying or selling at the current market price. It guarantees execution but not price, useful for liquid stocks.",
+    "source": "finance-trading",
+    "category": "order_types"
+  },
+  {
+    "question": "What is a limit order?",
+    "answer": "A limit order specifies buying or selling only at a specified price or better. It controls price but doesn't guarantee execution if the price isn't reached.",
+    "source": "finance-trading",
+    "category": "order_types"
+  },
+  {
+    "question": "What is beta in stocks?",
+    "answer": "Beta measures a stock's volatility relative to the overall market. Beta of 1 moves with market; above 1 is more volatile; below 1 is less volatile.",
+    "source": "finance-metrics",
+    "category": "risk_metrics"
+  },
+  {
+    "question": "What is EPS?",
+    "answer": "EPS (Earnings Per Share) is company profit divided by outstanding shares. Higher EPS indicates better profitability and is key for P/E ratio calculation.",
+    "source": "finance-metrics",
+    "category": "profitability"
+  },
+  {
+    "question": "What is a stock split?",
+    "answer": "A stock split increases the number of shares while proportionally reducing price. A 2-for-1 split doubles shares and halves price, making shares more affordable without changing total value.",
+    "source": "finance-corporate",
+    "category": "corporate_actions"
+  },
+  {
+    "question": "What is book value?",
+    "answer": "Book value is a company's net asset value (total assets minus liabilities) divided by outstanding shares. It represents liquidation value and is used in value investing.",
+    "source": "finance-valuation",
+    "category": "fundamental_analysis"
+  },
+  {
+    "question": "What is a dividend yield?",
+    "answer": "Dividend yield is annual dividend per share divided by stock price, expressed as percentage. It measures income return from dividends relative to investment.",
+    "source": "finance-metrics",
+    "category": "income_metrics"
+  },
+  {
+    "question": "What is a growth stock?",
+    "answer": "A growth stock is from a company expected to grow earnings faster than the market average. They typically reinvest profits rather than pay dividends and trade at high P/E ratios.",
+    "source": "finance-stocks",
+    "category": "stock_types"
+  },
+  {
+    "question": "What is a value stock?",
+    "answer": "A value stock trades below its intrinsic value based on fundamentals. These undervalued stocks offer potential for price appreciation when the market recognizes their true worth.",
+    "source": "finance-stocks",
+    "category": "stock_types"
+  },
+  {
+    "question": "What is alpha in investing?",
+    "answer": "Alpha measures investment returns above the benchmark index. Positive alpha indicates outperformance; negative alpha indicates underperformance. It reflects manager skill.",
+    "source": "finance-metrics",
+    "category": "performance_metrics"
+  },
+  {
+    "question": "What is a Demat account?",
+    "answer": "A Demat (Dematerialized) account holds securities electronically instead of physical certificates. Essential for trading in modern stock markets, it's linked to your trading account.",
+    "source": "finance-infrastructure",
+    "category": "accounts"
+  },
+  {
+    "question": "What is CAGR?",
+    "answer": "CAGR (Compound Annual Growth Rate) is the mean annual growth rate over a specified period longer than one year. It smooths returns and shows consistent growth rate.",
+    "source": "finance-metrics",
+    "category": "performance_metrics"
+  },
+  {
+    "question": "What is a correction in markets?",
+    "answer": "A market correction is a decline of 10-20% from recent highs. It's a normal part of market cycles, offering buying opportunities for long-term investors.",
+    "source": "finance-markets",
+    "category": "market_conditions"
+  },
+  {
+    "question": "What is sector rotation?",
+    "answer": "Sector rotation is shifting investments between sectors based on economic cycles. Certain sectors outperform in different phases: growth, peak, recession, recovery.",
+    "source": "finance-strategy",
+    "category": "tactical_investing"
+  },
+  {
+    "question": "What is a trailing stop?",
+    "answer": "A trailing stop is a dynamic stop-loss that moves with the stock price. It locks in profits as price rises while protecting against reversals.",
+    "source": "finance-trading",
+    "category": "order_types"
+  },
+  {
+    "question": "What is opportunity cost?",
+    "answer": "Opportunity cost is the potential benefit lost when choosing one investment over another. It represents the return you forfeit by not selecting the next best alternative.",
+    "source": "finance-concepts",
+    "category": "decision_making"
+  },
+  {
+    "question": "What is a recession?",
+    "answer": "A recession is a significant decline in economic activity lasting months or quarters, typically marked by two consecutive quarters of negative GDP growth.",
+    "source": "finance-economics",
+    "category": "economic_cycles"
+  },
+  {
+    "question": "What is yield to maturity?",
+    "answer": "Yield to maturity (YTM) is the total return on a bond if held until maturity, accounting for current price, par value, coupon payments, and time to maturity.",
+    "source": "finance-bonds",
+    "category": "fixed_income"
+  },
+  {
+    "question": "What is a penny stock?",
+    "answer": "A penny stock trades at very low prices (typically under $5) with small market cap. They're highly speculative, illiquid, and vulnerable to manipulation.",
+    "source": "finance-stocks",
+    "category": "stock_types"
+  },
+  {
+    "question": "What is market timing?",
+    "answer": "Market timing is attempting to predict market movements to buy low and sell high. It's extremely difficult and most experts recommend time in the market over timing the market.",
+    "source": "finance-strategy",
+    "category": "investment_approaches"
+  },
+  {
+    "question": "What is a hedge fund?",
+    "answer": "A hedge fund is an alternative investment using pooled funds and diverse strategies including leverage, derivatives, and short-selling to generate returns. Typically for accredited investors.",
+    "source": "finance-instruments",
+    "category": "alternative_investments"
+  },
+  {
+    "question": "What is short selling?",
+    "answer": "Short selling is borrowing shares to sell, hoping to buy them back cheaper later. Profits from price declines but has unlimited loss potential if price rises.",
+    "source": "finance-trading",
+    "category": "advanced_strategies"
+  },
+  {
+    "question": "What is a call option?",
+    "answer": "A call option gives the right (not obligation) to buy a stock at a specified price before expiration. Buyers profit when stock price exceeds strike price.",
+    "source": "finance-derivatives",
+    "category": "options"
+  },
+  {
+    "question": "What is a put option?",
+    "answer": "A put option gives the right (not obligation) to sell a stock at a specified price before expiration. Buyers profit when stock price falls below strike price.",
+    "source": "finance-derivatives",
+    "category": "options"
+  },
+  {
+    "question": "What is NAV in mutual funds?",
+    "answer": "NAV (Net Asset Value) is the per-share value of a mutual fund, calculated as total assets minus liabilities divided by outstanding shares. It's updated daily.",
+    "source": "finance-mutual-funds",
+    "category": "fund_metrics"
+  },
+  {
+    "question": "What is expense ratio?",
+    "answer": "Expense ratio is the annual fee mutual funds charge, expressed as a percentage of assets. Lower ratios mean more of your money is invested rather than going to fees.",
+    "source": "finance-funds",
+    "category": "costs"
+  },
+  {
+    "question": "What is index fund?",
+    "answer": "An index fund passively tracks a market index like S&P 500 or Nifty 50. It offers broad diversification, low fees, and typically outperforms most actively managed funds.",
+    "source": "finance-instruments",
+    "category": "passive_investing"
+  },
+  {
+    "question": "What is ETF?",
+    "answer": "ETF (Exchange Traded Fund) is a fund that trades on exchanges like stocks but holds a diversified basket of securities. It combines benefits of mutual funds and stocks.",
+    "source": "finance-instruments",
+    "category": "passive_investing"
+  },
+  {
+    "question": "What is equity?",
+    "answer": "Equity represents ownership in a company through shares of stock. Equity holders have claim on assets and earnings proportional to their shareholding.",
+    "source": "finance-basics",
+    "category": "ownership"
+  },
+  {
+    "question": "What is debt fund?",
+    "answer": "A debt fund invests in fixed-income securities like bonds, treasury bills, and corporate debt. It offers more stable returns than equity with lower risk.",
+    "source": "finance-instruments",
+    "category": "fixed_income"
+  },
+  {
+    "question": "What is a balanced fund?",
+    "answer": "A balanced fund invests in both equity and debt to balance growth and stability. Typical allocation is 60-70% equity and 30-40% debt.",
+    "source": "finance-instruments",
+    "category": "hybrid_funds"
+  },
+  {
+    "question": "What is capital gain?",
+    "answer": "Capital gain is profit from selling an asset above its purchase price. Short-term gains (held < 1 year) and long-term gains (held > 1 year) are taxed differently.",
+    "source": "finance-taxation",
+    "category": "returns"
+  },
+  {
+    "question": "What is market order validity?",
+    "answer": "Order validity determines how long an order remains active. Day orders expire at market close; Good Till Cancelled (GTC) orders remain until executed or cancelled.",
+    "source": "finance-trading",
+    "category": "order_mechanics"
+  },
+  {
+    "question": "What is bid-ask spread?",
+    "answer": "Bid-ask spread is the difference between highest price buyers will pay (bid) and lowest price sellers will accept (ask). Narrow spreads indicate high liquidity.",
+    "source": "finance-trading",
+    "category": "market_mechanics"
+  },
+  {
+    "question": "What is dilution?",
+    "answer": "Dilution occurs when a company issues new shares, reducing existing shareholders' ownership percentage. It can lower earnings per share if profits don't increase proportionally.",
+    "source": "finance-corporate",
+    "category": "shareholder_impact"
+  },
+  {
+    "question": "What is market maker?",
+    "answer": "A market maker is a firm that provides liquidity by continuously quoting buy and sell prices for securities. They profit from bid-ask spreads.",
+    "source": "finance-infrastructure",
+    "category": "market_participants"
+  },
+  {
+    "question": "What is insider trading?",
+    "answer": "Insider trading is buying or selling securities using non-public material information. It's illegal and heavily penalized, though legal insider transactions must be reported.",
+    "source": "finance-regulation",
+    "category": "compliance"
+  },
+  {
+    "question": "What is technical analysis?",
+    "answer": "Technical analysis studies price charts, patterns, and indicators to predict future movements. It assumes all information is reflected in price and history repeats.",
+    "source": "finance-analysis",
+    "category": "trading_methods"
+  },
+  {
+    "question": "What is fundamental analysis?",
+    "answer": "Fundamental analysis evaluates a company's intrinsic value by examining financial statements, management, industry, and economic factors. Value investors rely heavily on this.",
+    "source": "finance-analysis",
+    "category": "valuation_methods"
+  },
+  {
+    "question": "What is moving average?",
+    "answer": "Moving average smooths price data by calculating average price over a specific period (e.g., 50-day or 200-day). It identifies trends and support/resistance levels.",
+    "source": "finance-technical",
+    "category": "indicators"
+  },
+  {
+    "question": "What is RSI indicator?",
+    "answer": "RSI (Relative Strength Index) measures momentum on a 0-100 scale. Above 70 suggests overbought (potential sell); below 30 suggests oversold (potential buy).",
+    "source": "finance-technical",
+    "category": "indicators"
+  },
+  {
+    "question": "What is MACD?",
+    "answer": "MACD (Moving Average Convergence Divergence) is a momentum indicator showing relationship between two moving averages. Crossovers signal potential buy/sell opportunities.",
+    "source": "finance-technical",
+    "category": "indicators"
+  },
+  {
+    "question": "What is support level?",
+    "answer": "Support level is a price point where buying interest is strong enough to prevent further decline. It acts as a floor where stock tends to bounce back up.",
+    "source": "finance-technical",
+    "category": "price_levels"
+  },
+  {
+    "question": "What is resistance level?",
+    "answer": "Resistance level is a price point where selling pressure prevents further rise. It acts as a ceiling where stock struggles to break through.",
+    "source": "finance-technical",
+    "category": "price_levels"
+  },
+  {
+    "question": "What is breakout?",
+    "answer": "A breakout occurs when price moves above resistance or below support with increased volume. It signals potential start of new trend.",
+    "source": "finance-technical",
+    "category": "patterns"
+  },
+  {
+    "question": "What is dead cat bounce?",
+    "answer": "A dead cat bounce is a temporary recovery in a declining stock before resuming downtrend. It lures buyers who think the decline is over.",
+    "source": "finance-patterns",
+    "category": "market_phenomena"
+  },
+  {
+    "question": "What is pump and dump?",
+    "answer": "Pump and dump is illegal manipulation where promoters artificially inflate stock price (pump) through false claims, then sell their shares (dump), leaving others with losses.",
+    "source": "finance-fraud",
+    "category": "market_manipulation"
+  },
+  {
+    "question": "What is dollar averaging?",
+    "answer": "Dollar averaging is investing fixed dollar amounts regularly regardless of price. It averages out purchase cost and removes emotion from investing decisions.",
+    "source": "finance-strategy",
+    "category": "systematic_investing"
+  },
+  {
+    "question": "What is tax-loss harvesting?",
+    "answer": "Tax-loss harvesting is selling losing investments to offset capital gains taxes. The loss reduces taxable income while you can reinvest in similar assets.",
+    "source": "finance-taxation",
+    "category": "tax_strategies"
+  },
+  {
+    "question": "What is fiduciary duty?",
+    "answer": "Fiduciary duty is legal obligation to act in client's best interest, not your own. Financial advisors with fiduciary duty must prioritize client welfare above profits.",
+    "source": "finance-ethics",
+    "category": "professional_standards"
+  },
+  {
+    "question": "What is vesting period?",
+    "answer": "Vesting period is the time an employee must wait before gaining full ownership of employer-contributed retirement funds or stock options. It encourages retention.",
+    "source": "finance-compensation",
+    "category": "employment"
+  },
+  {
+    "question": "What is 401k?",
+    "answer": "A 401k is employer-sponsored retirement account allowing pre-tax contributions. Many employers match contributions, and investments grow tax-deferred until withdrawal.",
+    "source": "finance-retirement",
+    "category": "retirement_accounts"
+  },
+  {
+    "question": "What is IRA?",
+    "answer": "IRA (Individual Retirement Account) is a tax-advantaged retirement account. Traditional IRA offers tax-deferred growth; Roth IRA offers tax-free withdrawals in retirement.",
+    "source": "finance-retirement",
+    "category": "retirement_accounts"
+  },
+  {
+    "question": "What is emergency fund?",
+    "answer": "An emergency fund is 3-6 months of expenses saved in liquid, low-risk accounts. It provides financial security for unexpected events without selling investments.",
+    "source": "finance-planning",
+    "category": "financial_basics"
+  },
+  {
+    "question": "What is debt-to-equity ratio?",
+    "answer": "Debt-to-equity ratio measures company's financial leverage by dividing total debt by shareholders' equity. Higher ratios indicate more debt financing and financial risk.",
+    "source": "finance-metrics",
+    "category": "leverage"
+  },
+  {
+    "question": "What is return on equity?",
+    "answer": "Return on Equity (ROE) measures profitability by dividing net income by shareholders' equity. High ROE indicates efficient use of equity capital to generate profits.",
+    "source": "finance-metrics",
+    "category": "profitability"
+  },
+  {
+    "question": "What is cash flow?",
+    "answer": "Cash flow is net amount of cash moving in and out of business. Positive cash flow indicates company can meet obligations; it's more reliable than earnings.",
+    "source": "finance-fundamentals",
+    "category": "financial_health"
+  },
+  {
+    "question": "What is free cash flow?",
+    "answer": "Free cash flow is cash remaining after operating expenses and capital expenditures. It's available for dividends, buybacks, debt repayment, or growth investments.",
+    "source": "finance-metrics",
+    "category": "financial_health"
+  },
+  {
+    "question": "What is Warren Buffett's investment philosophy?",
+    "answer": "Buffett's philosophy: buy wonderful companies at fair prices, focus on economic moats, invest within circle of competence, be patient, and ignore market noise. Think like a business owner, not trader.",
+    "source": "finance-buffett",
+    "category": "investment_philosophy"
+  },
+  {
+    "question": "What is circle of competence?",
+    "answer": "Circle of competence is the area where you have deep knowledge and understanding. Buffett advises investing only in businesses within your circle to make informed decisions.",
+    "source": "finance-buffett",
+    "category": "investment_principles"
+  },
+  {
+    "question": "What is Mr. Market concept?",
+    "answer": "Mr. Market is Benjamin Graham's metaphor for market mood swings. He offers to buy or sell daily at various prices. Smart investors take advantage of his irrationality, not follow it.",
+    "source": "finance-graham",
+    "category": "behavioral_finance"
+  },
+  {
+    "question": "What is behavioral finance?",
+    "answer": "Behavioral finance studies how psychological factors influence investor decisions. Common biases include herd mentality, loss aversion, overconfidence, and recency bias.",
+    "source": "finance-psychology",
+    "category": "investor_behavior"
+  },
+  {
+    "question": "What is loss aversion?",
+    "answer": "Loss aversion is the tendency to feel losses more intensely than equivalent gains. Investors often hold losing positions too long and sell winners too quickly.",
+    "source": "finance-psychology",
+    "category": "cognitive_biases"
+  },
+  {
+    "question": "What is confirmation bias?",
+    "answer": "Confirmation bias is seeking information that confirms existing beliefs while ignoring contradictory evidence. It leads investors to overlook red flags and make poor decisions.",
+    "source": "finance-psychology",
+    "category": "cognitive_biases"
+  },
+  {
+    "question": "What is FOMO in investing?",
+    "answer": "FOMO (Fear of Missing Out) drives investors to buy assets during rallies due to anxiety about missing gains. It often leads to buying high and poor timing decisions.",
+    "source": "finance-psychology",
+    "category": "emotional_investing"
+  },
+  {
+    "question": "What is panic selling?",
+    "answer": "Panic selling is dumping investments during market declines out of fear. It locks in losses and violates the principle of buying low and selling high.",
+    "source": "finance-psychology",
+    "category": "emotional_investing"
+  },
+  {
+    "question": "What is asset class?",
+    "answer": "Asset class is a group of investments with similar characteristics and behavior. Main classes: equities (stocks), fixed income (bonds), cash equivalents, real estate, commodities.",
+    "source": "finance-basics",
+    "category": "investment_types"
+  },
+  {
+    "question": "What is correlation in investing?",
+    "answer": "Correlation measures how two investments move together. Positive correlation means they move together; negative correlation means they move opposite. Low correlation improves diversification.",
+    "source": "finance-concepts",
+    "category": "portfolio_theory"
+  },
+  {
+    "question": "What is modern portfolio theory?",
+    "answer": "Modern Portfolio Theory optimizes portfolio by maximizing return for given risk level through diversification. It emphasizes the portfolio as a whole rather than individual securities.",
+    "source": "finance-theory",
+    "category": "portfolio_management"
+  },
+  {
+    "question": "What is efficient market hypothesis?",
+    "answer": "Efficient Market Hypothesis states that stock prices reflect all available information, making it impossible to consistently beat the market. It supports passive index investing.",
+    "source": "finance-theory",
+    "category": "market_theory"
+  },
+  {
+    "question": "What is risk tolerance?",
+    "answer": "Risk tolerance is your ability and willingness to endure investment losses. It depends on financial situation, time horizon, goals, and emotional capacity for volatility.",
+    "source": "finance-planning",
+    "category": "investor_profile"
+  },
+  {
+    "question": "What is time horizon?",
+    "answer": "Time horizon is the length of time you plan to hold an investment before needing the money. Longer horizons allow for more aggressive, higher-risk investments.",
+    "source": "finance-planning",
+    "category": "investment_planning"
+  },
+  {
+    "question": "What is rupee cost averaging?",
+    "answer": "Rupee cost averaging is investing fixed amounts regularly regardless of market conditions. It reduces the impact of volatility by buying more units when prices are low.",
+    "source": "finance-strategy",
+    "category": "systematic_investing"
+  },
+  {
+    "question": "What is lump sum investing?",
+    "answer": "Lump sum investing is deploying a large amount at once rather than periodically. Historically it outperforms dollar-cost averaging but requires more timing confidence.",
+    "source": "finance-strategy",
+    "category": "investment_methods"
+  },
+  {
+    "question": "What is Sharpe ratio?",
+    "answer": "Sharpe ratio measures risk-adjusted return by dividing excess return over risk-free rate by standard deviation. Higher Sharpe ratio indicates better risk-adjusted performance.",
+    "source": "finance-metrics",
+    "category": "risk_adjusted_returns"
+  },
+  {
+    "question": "What is standard deviation in finance?",
+    "answer": "Standard deviation measures investment volatility by showing how much returns vary from average. Higher standard deviation means greater risk and price fluctuation.",
+    "source": "finance-statistics",
+    "category": "risk_metrics"
+  },
+  {
+    "question": "What is dollar cost averaging vs lump sum?",
+    "answer": "Dollar-cost averaging invests gradually to reduce timing risk; lump sum invests all at once. Lump sum historically performs better, but DCA provides emotional comfort during volatility.",
+    "source": "finance-strategy",
+    "category": "investment_timing"
+  }
+]

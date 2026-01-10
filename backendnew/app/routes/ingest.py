@@ -50,8 +50,9 @@ def ingest_batch(payload: BatchPayload):
             total_chunks += chunks_added
         except ValueError as e:
             errors.append({"index": idx, "error": str(e)})
-        except Exception:
-            errors.append({"index": idx, "error": "Ingestion failed"})
+        except Exception as e:
+            # Surface the actual error to help debugging (e.g., embedding failures)
+            errors.append({"index": idx, "error": str(e)})
 
     return {
         "status": "ok" if not errors else "partial",

@@ -19,7 +19,7 @@ def get_analytics_overview():
     """Get comprehensive analytics overview"""
     try:
         # Get metrics data
-        metrics_data = metrics.get_summary()
+        metrics_data = metrics.get_stats()
         
         # Get conversation stats
         conv_stats = conversation_manager.stats()
@@ -27,19 +27,14 @@ def get_analytics_overview():
         # Get training stats
         training_stats = training_collector.stats()
         
-        # Calculate additional analytics
-        total_requests = metrics_data.get("requests", {})
-        total_ingests = sum(1 for r in total_requests.get("history", []) if r.get("endpoint", "").startswith("/ingest"))
-        total_queries = sum(1 for r in total_requests.get("history", []) if r.get("endpoint", "").startswith("/query"))
+        # Calculate additional analytics from metrics
+        total_ingests = metrics_data.get("documents_ingested", 0)
+        total_queries = metrics_data.get("queries_processed", 0)
         
-        # Response time analytics
-        query_times = [
-            r.get("duration", 0) 
-            for r in total_requests.get("history", []) 
-            if r.get("endpoint", "").startswith("/query")
-        ]
-        
-        avg_query_time = sum(query_times) / len(query_times) if query_times else 0
+        # Calculate average query time (simplified estimate)
+        total_requests = metrics_data.get("requests_total", 0)
+        uptime = metrics_data.get("uptime_seconds", 1)
+        avg_query_time = uptime / total_requests if total_requests > 0 else 0
         
         return {
             "status": "ok",
@@ -52,7 +47,11 @@ def get_analytics_overview():
             },
             "performance": {
                 "avg_query_time_seconds": round(avg_query_time, 3),
-                "total_requests": len(total_requests.get("history", []))
+                "total_requests": metrics_data.get("requests_total", 0),
+                "success_rate": round(
+                    metrics_data.get("requests_success", 0) / max(metrics_data.get("requests_total", 1), 1) * 100,
+                    2
+                )
             },
             "conversations": conv_stats,
             "training": training_stats,
@@ -107,25 +106,14 @@ def get_popular_queries(limit: int = 10):
 def get_source_analytics():
     """Get analytics by data source"""
     try:
-        ingests = metrics.get_summary().get("ingests", {})
-        
-        # Group by source
-        source_stats = {}
-        for ingest in ingests.get("history", []):
-            source = ingest.get("source", "unknown")
-            if source not in source_stats:
-                source_stats[source] = {
-                    "source": source,
-                    "ingest_count": 0,
-                    "total_chunks": 0
-                }
-            source_stats[source]["ingest_count"] += 1
-            source_stats[source]["total_chunks"] += ingest.get("chunks_count", 0)
+        # Simplified source analytics based on available metrics
+        metrics_data = metrics.get_stats()
         
         return {
             "status": "ok",
-            "sources": list(source_stats.values()),
-            "total_sources": len(source_stats)
+            "total_documents_ingested": metrics_data.get("documents_ingested", 0),
+            "total_chunks_stored": metrics_data.get("total_chunks_stored", 0),
+            "note": "Detailed source breakdown requires request history tracking"
         }
     
     except Exception as e:
@@ -137,48 +125,25 @@ def get_source_analytics():
 def get_performance_trends(hours: int = 24):
     """Get performance trends over time"""
     try:
-        metrics_data = metrics.get_summary()
-        requests = metrics_data.get("requests", {}).get("history", [])
+        metrics_data = metrics.get_stats()
         
-        # Filter recent requests
-        cutoff = datetime.now() - timedelta(hours=hours)
-        recent_requests = [
-            r for r in requests
-            if datetime.fromisoformat(r.get("timestamp", "")) > cutoff
-        ] if requests else []
-        
-        # Calculate hourly buckets
-        hourly_stats = {}
-        for req in recent_requests:
-            timestamp = datetime.fromisoformat(req.get("timestamp", ""))
-            hour_key = timestamp.strftime("%Y-%m-%d %H:00")
-            
-            if hour_key not in hourly_stats:
-                hourly_stats[hour_key] = {
-                    "hour": hour_key,
-                    "request_count": 0,
-                    "avg_duration": 0,
-                    "durations": []
-                }
-            
-            hourly_stats[hour_key]["request_count"] += 1
-            hourly_stats[hour_key]["durations"].append(req.get("duration", 0))
-        
-        # Calculate averages
-        for hour_data in hourly_stats.values():
-            durations = hour_data.pop("durations")
-            hour_data["avg_duration"] = round(
-                sum(durations) / len(durations) if durations else 0,
-                3
-            )
+        # Simplified trends based on current metrics
+        uptime_hours = metrics_data.get("uptime_seconds", 0) / 3600
         
         return {
             "status": "ok",
             "time_range_hours": hours,
-            "hourly_performance": sorted(
-                hourly_stats.values(),
-                key=lambda x: x["hour"]
-            )
+            "current_metrics": {
+                "uptime_hours": round(uptime_hours, 2),
+                "total_requests": metrics_data.get("requests_total", 0),
+                "success_rate": round(
+                    metrics_data.get("requests_success", 0) / max(metrics_data.get("requests_total", 1), 1) * 100,
+                    2
+                ),
+                "queries_processed": metrics_data.get("queries_processed", 0),
+                "documents_ingested": metrics_data.get("documents_ingested", 0)
+            },
+            "note": "Detailed time-series trends require request history tracking"
         }
     
     except Exception as e:

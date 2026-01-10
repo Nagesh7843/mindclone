@@ -136,7 +136,6 @@ class RAGEngine:
         similarities = [1 - d for d in distances]
         avg_confidence = sum(similarities) / len(similarities) if similarities else 0.0
         confidence_score = round(avg_confidence, 3)
-            }
 
         context = "\n\n".join(context_chunks[:5])
         prompt = self._build_prompt(question, context)

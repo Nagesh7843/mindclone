@@ -17,6 +17,7 @@ from backendnew.app.routes.embeddings import router as embeddings_router
 from contextlib import asynccontextmanager
 from backendnew.app.routes.ingest import router as ingest_router
 from backendnew.app.routes.training import router as training_router
+from backendnew.app.routes.analytics import router as analytics_router
 from backendnew.app.metrics import metrics
 from backendnew.app.prom_exporter import render_latest, observe_request
 
@@ -148,6 +149,7 @@ app.include_router(query_router, prefix="/query", tags=["Query"])
 app.include_router(embeddings_router, prefix="/embeddings", tags=["Embeddings"])
 app.include_router(ingest_router, prefix="/ingest", tags=["Ingest"])
 app.include_router(training_router, prefix="/training", tags=["Training"])
+app.include_router(analytics_router, prefix="/analytics", tags=["Analytics"])
 
 # Serve minimal web UI
 app.mount("/ui", StaticFiles(directory="web", html=True), name="ui")

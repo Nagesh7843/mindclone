@@ -175,6 +175,43 @@ class TrainingDataCollector:
                 users.append(user_dir.name)
         return sorted(users)
     
+    def stats(self) -> Dict[str, Any]:
+        """Get overall statistics (alias for backward compatibility)"""
+        users = self.get_all_users()
+        total_interactions = 0
+        
+        for user_id in users:
+            user_stats = self.get_stats(user_id)
+            total_interactions += user_stats.get("total_interactions", 0)
+        
+        return {
+            "total_interactions": total_interactions,
+            "total_users": len(users),
+            "users": users,
+            "ready_for_training": total_interactions >= 100
+        }
+    
+    def stats_for_user(self, user_id: str) -> Dict[str, Any]:
+        """Get statistics for a specific user"""
+        user_data = self.get_user_data(user_id)
+        
+        if not user_data:
+            return {
+                "total_interactions": 0,
+                "sample_interactions": [],
+                "last_interaction_time": None
+            }
+        
+        # Get last interaction timestamp
+        last_interaction = max(user_data, key=lambda x: x.get("timestamp", ""))
+        
+        return {
+            "total_interactions": len(user_data),
+            "sample_interactions": user_data[-5:] if len(user_data) > 5 else user_data,
+            "last_interaction_time": last_interaction.get("timestamp")
+        }
+
+    
     def delete_user_data(self, user_id: str) -> bool:
         """Delete all data for a specific user (GDPR compliance)"""
         import shutil
